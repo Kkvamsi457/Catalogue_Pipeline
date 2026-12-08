@@ -1,0 +1,4 @@
+sku,name,category,product_description,returnable,return_window_days,price_inr,stock,updated_at
+HP-4710,Bluetooth headphones,Audio,Over-ear wireless headphones with a 30-hour battery and USB-C charging.,yes,7,1899,38,2026-12-08T09:05:00+05:30
+SH-4521,Running shoes,Footwear,Lightweight running shoes with a cushioned sole. Sizes 6 to 11.,yes,15,2499,17,2026-12-08T09:07:00+05:30
+AF-9100,Air fryer,Kitchen,4-litre air fryer with 8 cooking presets.,yes,10,5499,11,2026-12-08T09:10:00+05:30

@@ -1,0 +1,311 @@
+﻿{
+  "file": "catalogue_2026-12-06.csv",
+  "status": "success",
+  "error": null,
+  "rows": [
+    {
+      "row": 2,
+      "sku": "HP-4710",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 3,
+      "sku": "SH-4521",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 4,
+      "sku": "KT-4588",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 5,
+      "sku": "EB-1001",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 6,
+      "sku": "BL-2203",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 7,
+      "sku": "LP-3300",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 8,
+      "sku": "BP-5100",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 9,
+      "sku": "SL-0907",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 10,
+      "sku": "CR-6100",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 11,
+      "sku": "SP-8000",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 12,
+      "sku": "TW-0001",
+      "status": "rejected",
+      "reason": "unknown category: 'Bath'"
+    }
+  ],
+  "deleted": [],
+  "counts": {
+    "new": 10,
+    "changed": 0,
+    "unchanged": 0,
+    "duplicate": 0,
+    "rejected": 1,
+    "deleted": 0
+  }
+}
+{
+  "file": "catalogue_2026-12-07.csv",
+  "status": "success",
+  "error": null,
+  "rows": [
+    {
+      "row": 2,
+      "sku": "HP-4710",
+      "status": "changed",
+      "reason": ""
+    },
+    {
+      "row": 3,
+      "sku": "SH-4521",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 4,
+      "sku": "KT-4588",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 5,
+      "sku": "EB-1001",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 6,
+      "sku": "BL-2203",
+      "status": "changed",
+      "reason": ""
+    },
+    {
+      "row": 7,
+      "sku": "BP-5100",
+      "status": "rejected",
+      "reason": "return_window_days must be a whole number from 0 to 30, got '45'"
+    },
+    {
+      "row": 8,
+      "sku": "SL-0907",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 9,
+      "sku": "CR-6100",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 10,
+      "sku": "CR-6100",
+      "status": "duplicate",
+      "reason": "identical copy of row 9"
+    },
+    {
+      "row": 11,
+      "sku": "SP-8000",
+      "status": "rejected",
+      "reason": "conflicting rows for SP-8000 (rows 11, 12)"
+    },
+    {
+      "row": 12,
+      "sku": "SP-8000",
+      "status": "rejected",
+      "reason": "conflicting rows for SP-8000 (rows 11, 12)"
+    },
+    {
+      "row": 13,
+      "sku": "TW-0001",
+      "status": "new",
+      "reason": ""
+    },
+    {
+      "row": 14,
+      "sku": "MT-7700",
+      "status": "rejected",
+      "reason": "unknown category: 'Fitness'"
+    },
+    {
+      "row": 15,
+      "sku": "KN-2400",
+      "status": "rejected",
+      "reason": "description is empty"
+    },
+    {
+      "row": 16,
+      "sku": "AF-9100",
+      "status": "new",
+      "reason": ""
+    }
+  ],
+  "deleted": [
+    "LP-3300"
+  ],
+  "counts": {
+    "new": 2,
+    "changed": 2,
+    "unchanged": 5,
+    "duplicate": 1,
+    "rejected": 5,
+    "deleted": 1
+  }
+}
+{
+  "file": "catalogue_2026-12-07.csv",
+  "status": "success",
+  "error": null,
+  "rows": [
+    {
+      "row": 2,
+      "sku": "HP-4710",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 3,
+      "sku": "SH-4521",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 4,
+      "sku": "KT-4588",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 5,
+      "sku": "EB-1001",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 6,
+      "sku": "BL-2203",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 7,
+      "sku": "BP-5100",
+      "status": "rejected",
+      "reason": "return_window_days must be a whole number from 0 to 30, got '45'"
+    },
+    {
+      "row": 8,
+      "sku": "SL-0907",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 9,
+      "sku": "CR-6100",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 10,
+      "sku": "CR-6100",
+      "status": "duplicate",
+      "reason": "identical copy of row 9"
+    },
+    {
+      "row": 11,
+      "sku": "SP-8000",
+      "status": "rejected",
+      "reason": "conflicting rows for SP-8000 (rows 11, 12)"
+    },
+    {
+      "row": 12,
+      "sku": "SP-8000",
+      "status": "rejected",
+      "reason": "conflicting rows for SP-8000 (rows 11, 12)"
+    },
+    {
+      "row": 13,
+      "sku": "TW-0001",
+      "status": "unchanged",
+      "reason": ""
+    },
+    {
+      "row": 14,
+      "sku": "MT-7700",
+      "status": "rejected",
+      "reason": "unknown category: 'Fitness'"
+    },
+    {
+      "row": 15,
+      "sku": "KN-2400",
+      "status": "rejected",
+      "reason": "description is empty"
+    },
+    {
+      "row": 16,
+      "sku": "AF-9100",
+      "status": "unchanged",
+      "reason": ""
+    }
+  ],
+  "deleted": [],
+  "counts": {
+    "new": 0,
+    "changed": 0,
+    "unchanged": 9,
+    "duplicate": 1,
+    "rejected": 5,
+    "deleted": 0
+  }
+}
+{
+  "file": "catalogue_2026-12-08.csv",
+  "status": "failed",
+  "error": "missing column: description",
+  "rows": [],
+  "deleted": [],
+  "counts": {
+    "new": 0,
+    "changed": 0,
+    "unchanged": 0,
+    "duplicate": 0,
+    "rejected": 0,
+    "deleted": 0
+  }
+}

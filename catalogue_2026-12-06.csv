@@ -1,0 +1,12 @@
+sku,name,category,description,returnable,return_window_days,price_inr,stock,updated_at
+HP-4710,Bluetooth headphones,Audio,Over-ear wireless headphones with a 30-hour battery and USB-C charging.,yes,10,1899,42,2026-11-20T10:00:00+05:30
+SH-4521,Running shoes,Footwear,Lightweight running shoes with a cushioned sole. Sizes 6 to 11.,yes,15,2499,18,2026-10-02T09:30:00+05:30
+KT-4588,Electric kettle,Kitchen,1.5-litre stainless steel kettle with auto shut-off.,yes,10,1299,25,2026-09-14T16:00:00+05:30
+EB-1001,Wireless earbuds,Audio,True wireless earbuds with a charging case. Not returnable for hygiene reasons.,no,0,2199,60,2026-11-01T11:00:00+05:30
+BL-2203,Mixer grinder,Kitchen,750 W mixer grinder with three steel jars.,yes,10,3499,9,2026-08-21T12:15:00+05:30
+LP-3300,Table lamp,Home,LED table lamp with three brightness levels.,yes,10,899,33,2026-07-05T17:40:00+05:30
+BP-5100,Laptop backpack,Bags,Water-resistant backpack with a padded 15.6-inch laptop sleeve.,yes,15,1599,21,2026-11-11T13:20:00+05:30
+SL-0907,Flip-flops,Footwear,Rubber flip-flops for everyday use.,yes,7,299,140,2026-06-30T08:50:00+05:30
+CR-6100,Ceramic mug set,Kitchen,Set of four 350 ml ceramic mugs.,yes,7,649,50,2026-10-20T15:05:00+05:30
+SP-8000,Bluetooth speaker,Audio,Portable waterproof speaker with a 12-hour battery.,yes,10,2799,14,2026-11-25T18:30:00+05:30
+TW-0001,Bath towel,Bath,Cotton bath towel. 70 x 140 cm.,yes,7,499,80,2026-12-05T19:00:00+05:30

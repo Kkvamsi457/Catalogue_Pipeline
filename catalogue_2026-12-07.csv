@@ -1,0 +1,16 @@
+sku,name,category,description,returnable,return_window_days,price_inr,stock,updated_at
+HP-4710,Bluetooth headphones,Audio,Over-ear wireless headphones with a 30-hour battery and USB-C charging.,yes,7,1899,40,2026-12-07T09:10:00+05:30
+SH-4521,Running shoes,Footwear,Lightweight running shoes with a cushioned sole. Sizes 6 to 11.,yes,15,2499,18,2026-12-07T09:12:00+05:30
+KT-4588,Electric kettle,Kitchen,1.5-litre stainless steel kettle with auto shut-off.,yes,10,1199,19,2026-12-07T09:15:00+05:30
+EB-1001,Wireless earbuds,Audio,True wireless earbuds with a charging case. Not returnable for hygiene reasons.,No ,0,2199,58,2026-12-07T09:20:00+05:30
+BL-2203,Mixer grinder,Kitchen,750 W mixer grinder with three steel jars and a 2-year warranty.,yes,10,3499,9,2026-12-07T09:25:00+05:30
+BP-5100,Laptop backpack,Bags,Water-resistant backpack with a padded 15.6-inch laptop sleeve.,yes,45,1599,20,2026-12-07T09:30:00+05:30
+SL-0907,Flip-flops,Footwear,Rubber flip-flops for everyday use.,yes,7,299,0,2026-12-07T09:32:00+05:30
+CR-6100,Ceramic mug set,Kitchen,Set of four 350 ml ceramic mugs.,yes,7,649,50,2026-10-20T15:05:00+05:30
+CR-6100,Ceramic mug set,Kitchen,Set of four 350 ml ceramic mugs.,yes,7,649,50,2026-10-20T15:05:00+05:30
+SP-8000,Bluetooth speaker,Audio,Portable waterproof speaker with a 12-hour battery.,yes,10,2799,14,2026-11-25T18:30:00+05:30
+SP-8000,Bluetooth speaker,Audio,Portable waterproof speaker with a 20-hour battery.,yes,10,2999,14,2026-12-07T09:40:00+05:30
+TW-0001,Bath towel,Home,Cotton bath towel. 70 x 140 cm.,yes,7,499,80,2026-12-07T09:45:00+05:30
+MT-7700,Yoga mat,Fitness,6 mm non-slip yoga mat.,yes,10,999,30,2026-12-07T09:50:00+05:30
+KN-2400,Chef's knife,Kitchen,,yes,10,1299,15,2026-12-07T09:55:00+05:30
+AF-9100,Air fryer,Kitchen,4-litre air fryer with 8 cooking presets.,yes,10,5499,12,2026-12-07T10:00:00+05:30
